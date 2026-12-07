@@ -2669,7 +2669,7 @@ function renderNewspaperArticles() {
 
                 <div class="newspaper-meta">
 
-                    ${year ? `<span>${escapeHTML(year)}</span>` : ""}
+                    ${year && !displayDate ? `<span>${escapeHTML(year)}</span>` : ""}
 
                     ${displayDate ? `<span>${escapeHTML(displayDate)}</span>` : ""}
 
